@@ -1,5 +1,7 @@
 # 🔴 Warmonitor
 
+> **Project status — 11 December 2026:** Development discontinued; approved for archival preparation. The owner reports that the Vercel project was deleted on 11 December 2026. In addition to the original Textual terminal UI, the repository contains a Flask web frontend and Vercel deployment configuration (see PR #3, PR #4 and `vercel.json`). The documentation below describes the historical implementation, not a currently operated service. No new deployment or maintenance is planned; local installations have not been independently checked.
+
 **Live Iran–USA conflict terminal dashboard** — a modern, async TUI built with [Textual](https://textual.textualize.io/).
 
 ```
